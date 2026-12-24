@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Portfolio</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Ruchi Singhal</h1>
+    <p>Visual Designer</p>
+  </header>
+
+  <main class="portfolio-grid">
+    <article class="project-card" data-title="Noir Comic Dossier" data-desc="An interactive digital flipbook built with HTML, CSS, and JS.">
+      <img src="assets/test.jpg" alt="Project 1">
+      <div class="card-info">
+        <h2>placeholder</h2>
+        <span>Web Design</span>
+      </div>
+    </article>
+
+    <article class="project-card" data-title="book?" data-desc="Minimalist book">
+      <img src="assets/test.jpg" alt="Project 2">
+      <div class="card-info">
+        <h2>placeholder</h2>
+        <span>UI / Frontend</span>
+      </div>
+    </article>
+
+    <article class="project-card" data-title="Visual Pomodoro" data-desc="A distraction-free productivity timer with custom CSS animations.">
+      <img src="https://placeholder.com" alt="Project 3">
+      <div class="card-info">
+        <h2>placeholder</h2>
+        <span>Web Tool</span>
+      </div>
+    </article>
+  </main>
+
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <button id="close-btn" class="close-btn">&times;</button>
+      <img id="modal-img" src="" alt="Project Preview">
+      <h2 id="modal-title"></h2>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
