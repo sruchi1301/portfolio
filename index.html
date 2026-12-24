@@ -3,50 +3,129 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Design Portfolio</title>
+  <title>Portfolio — Work</title>
   <link rel="stylesheet" href="main.css">
 </head>
 <body>
 
-  <header class="header">
-    <h1>Ruchi Singhal</h1>
-    <p>Visual Designer</p>
-  </header>
+  <div class="layout">
+    <!-- navbar-->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <h1 class="site-title">Ruchi Singhal</h1>
+        <p class="site-role">Visual Designer</p>
 
-  <main class="portfolio-grid">
-    <article class="project-card" data-title="Noir Comic Dossier" data-desc="An interactive digital flipbook built with HTML, CSS, and JS.">
-      <img src="assets/test.jpg" alt="Project 1">
-      <div class="card-info">
-        <h2>placeholder</h2>
-        <span>Web Design</span>
+        <nav class="nav-links">
+          <a href="index.html" class="active">Projects</a>
+          <a href="about.html">About Me</a>
+        </nav>
       </div>
-    </article>
 
-    <article class="project-card" data-title="book?" data-desc="Minimalist book">
-      <img src="assets/test.jpg" alt="Project 2">
-      <div class="card-info">
-        <h2>placeholder</h2>
-        <span>UI / Frontend</span>
+      <!-- skills -->
+      <div class="skills-box">
+        <h3>Skills</h3>
+        <ul>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Adobe Suite (Indesign, Illustrator, Photoshop, Lightroom, Bridge)</li>
+          <li>UI / Layout Design</li>
+          <li>Typography</li>
+        </ul>
       </div>
-    </article>
+    </aside>
 
-    <article class="project-card" data-title="Visual Pomodoro" data-desc="A distraction-free productivity timer with custom CSS animations.">
-      <img src="https://placeholder.com" alt="Project 3">
-      <div class="card-info">
-        <h2>placeholder</h2>
-        <span>Web Tool</span>
-      </div>
-    </article>
-  </main>
+    <!-- main projects -->
+    <main class="content">
+      
+      <!-- Project 1 -->
+      <section class="project-feature">
+        <div class="project-header">
+          <div class="project-text">
+            <h2>Clock <span class="tag">• Web Design</span></h2>
+            <p>An interactive digital flipbook built with HTML, CSS, and JavaScript. Designed to mimic print dossier spreads with uniform cover framing.</p>
+          </div>
+          <div class="gallery-controls">
+            <button class="prev-btn" aria-label="Previous image">&larr;</button>
+            <span class="slide-counter">1 / 5</span>
+            <button class="next-btn" aria-label="Next image">&rarr;</button>
+          </div>
+        </div>
 
+        <div class="gallery-viewport">
+          <div class="image-track">
+            <div class="slide"><img src="https://placehold.co" alt="Slide 1"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Slide 2"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Slide 3"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Slide 4"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Slide 5"></div>
+          </div>
+        </div>
+      </section>
 
-  <div id="modal" class="modal">
-    <div class="modal-content">
-      <button id="close-btn" class="close-btn">&times;</button>
-      <img id="modal-img" src="" alt="Project Preview">
-      <h2 id="modal-title"></h2>
-      <p id="modal-desc"></p>
+      <!-- Project 2 -->
+      <section class="project-feature">
+        <div class="project-header">
+          <div class="project-text">
+            <h2>Overcast Audio <span class="tag">• UI / Frontend</span></h2>
+            <p>A dark-themed album playlist interface featuring a sticky frosted-slate navigation bar and atmospheric typography.</p>
+          </div>
+          <div class="gallery-controls">
+            <button class="prev-btn" aria-label="Previous image">&larr;</button>
+            <span class="slide-counter">1 / 5</span>
+            <button class="next-btn" aria-label="Next image">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="gallery-viewport">
+          <div class="image-track">
+            <div class="slide"><img src="https://placehold.co" alt="Screen 1"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Screen 2"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Screen 3"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Screen 4"></div>
+            <div class="slide"><img src="https://placehold.co" alt="Screen 5"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Website Project (Matches Pure Black Minimalist CSS) -->
+<section class="project-feature">
+  <div class="project-header">
+    <div class="project-text">
+      <h2>Overcast Audio Player <span class="tag">• Live Website</span></h2>
+      <p>A dark-themed album playlist interface featuring a sticky frosted-slate navigation bar and custom audio controls.</p>
     </div>
+    
+    <!-- Flat Link Button (Matches Arrow Buttons) -->
+    <a href="https://your-live-site-link.com" target="_blank" rel="noopener noreferrer" class="visit-btn">
+      Visit Site &nearr;
+    </a>
+  </div>
+
+  <!-- Borderless Dark Browser Frame -->
+  <div class="browser-window">
+    <div class="browser-bar">
+      <div class="browser-dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="browser-url">your-live-site-link.com</div>
+    </div>
+
+    <!-- Option A: Live Interactive Preview -->
+    <div class="browser-viewport">
+      <iframe src="https://your-live-site-link.com" title="Overcast Audio Live Preview" loading="lazy"></iframe>
+    </div>
+
+    <!-- Option B: Clickable Screenshot Fallback (Uncomment if needed)
+    <a href="https://your-live-site-link.com" target="_blank" rel="noopener noreferrer" class="browser-screenshot">
+      <img src="overcast-screenshot.png" alt="Overcast Audio Screenshot">
+    </a>
+    -->
+  </div>
+</section>
+
+
+    </main>
   </div>
 
   <script src="main.js"></script>

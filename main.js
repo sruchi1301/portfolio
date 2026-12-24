@@ -1,31 +1,40 @@
-var cards = document.querySelectorAll('.project-card');
-var modal = document.getElementById('modal');
-var closeBtn = document.getElementById('close-btn');
+var projects = document.querySelectorAll('.project-feature');
 
-var modalImg = document.getElementById('modal-img');
-var modalTitle = document.getElementById('modal-title');
-var modalDesc = document.getElementById('modal-desc');
-
-for (var i = 0; i < cards.length; i++) {
-  cards[i].addEventListener('click', function() {
-    var imgSrc = this.querySelector('img').src;
-    var title = this.getAttribute('data-title');
-    var desc = this.getAttribute('data-desc');
-
-    modalImg.src = imgSrc;
-    modalTitle.textContent = title;
-    modalDesc.textContent = desc;
-
-    modal.classList.add('active');
-  });
+for (var i = 0; i < projects.length; i++) {
+  setupGallery(projects[i]);
 }
 
-closeBtn.addEventListener('click', function() {
-  modal.classList.remove('active');
-});
+function setupGallery(project) {
+  var track = project.querySelector('.image-track');
+  var slides = project.querySelectorAll('.slide');
+  var prevBtn = project.querySelector('.prev-btn');
+  var nextBtn = project.querySelector('.next-btn');
+  var counter = project.querySelector('.slide-counter');
 
-modal.addEventListener('click', function(event) {
-  if (event.target === modal) {
-    modal.classList.remove('active');
+  var currentIndex = 0;
+  var totalSlides = slides.length;
+
+  function updateGallery() {
+    track.style.transform = 'translateX(-' + (currentIndex * 100) + '%)';
+    counter.textContent = (currentIndex + 1) + ' / ' + totalSlides;
   }
-});
+
+  prevBtn.addEventListener('click', function() {
+    currentIndex--;
+    if (currentIndex < 0) {
+      currentIndex = totalSlides - 1;
+    }
+    updateGallery();
+  });
+
+  nextBtn.addEventListener('click', function() {
+    currentIndex++;
+    if (currentIndex >= totalSlides) {
+      currentIndex = 0;
+    }
+    updateGallery();
+  });
+
+  // Set initial counter accurately
+  updateGallery();
+}
